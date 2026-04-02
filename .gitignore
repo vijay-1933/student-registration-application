@@ -1,0 +1,27 @@
+# python
+env/
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+
+# django
+media/
+staticfiles/
+
+# node
+node_modules/
+
+# angular
+dist/
+.angular/
+
+# vscode
+.vscode/
+
+# system
+.DS_Store
+Thumbs.db
+
+# logs
+*.log

@@ -1,0 +1,56 @@
+<!-- <ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>signup</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">signup</ion-title>
+    </ion-toolbar>
+  </ion-header>
+</ion-content> -->
+<ion-content class="signup-bg" scroll-y="true">
+
+  <div class="signup-container">
+    <div class="brand">
+      <img src="/assets/logo.png" class="logo"/>
+      <h1>THINK CREW</h1>
+      <P>STUDENT PORTAL</P>
+    </div >
+      <ion-card class="signup-card">
+        <ion-item>
+          <ion-input name="first_name" placeholder="first name"[(ngModel)]="form.first_name"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-input name="last_name" placeholder="last name"[(ngModel)]="form.last_name"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-input name="username" placeholder="username"[(ngModel)]="form.username"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-input name="password" placeholder="password"[(ngModel)]="form.password"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-input name="contact" placeholder="contact"[(ngModel)]="form.contact"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-input name="course" placeholder="course"[(ngModel)]="form.course"></ion-input>
+        </ion-item>
+        <ion-item>
+          <ion-input name="address" placeholder="address"[(ngModel)]="form.address"></ion-input>
+        </ion-item>
+        <ion-button  expand="block" class="signup-btn" (click)="signup()">CREATE ACCOUNT</ion-button>
+        <p style="text-align:center;margin-top:10px;">
+          Already have an account?
+          <span style="color:blue;cursor:pointer;"(click)="goToLogin()">
+            Log in
+          </span>
+      </ion-card>
+  </div>
+</ion-content>
+
+
+
+

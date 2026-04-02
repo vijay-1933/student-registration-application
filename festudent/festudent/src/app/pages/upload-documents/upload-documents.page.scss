@@ -1,0 +1,135 @@
+
+ion-content {
+  --background: linear-gradient(135deg, #2563eb, #7c3aed);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.upload-card{
+    height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+
+
+@keyframes floatCard {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+ion-card {
+  width: 95%;
+  max-width: 480px;
+  padding: 20px;
+  border-radius: 25px;
+
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+
+  box-shadow: 
+    0 10px 30px rgba(0, 0, 0, 0.3),
+    inset 0 0 20px rgba(255, 255, 255, 0.05);
+
+  color: #fff;
+  animation: floatCard 4s ease-in-out infinite;
+  transition: 0.4s ease;
+}
+ion-card:hover {
+  transform: translateY(-6px);
+}
+
+ion-card-title {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+ion-input {
+  --background: rgba(255, 255, 255, 0.18);
+  --padding-start: 14px;
+  --border-radius: 12px;
+  --color: white;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+ion-button {
+  margin-top: 14px;
+  border-radius: 14px;
+  font-weight: 600;
+  text-transform: none;
+  transition: 0.3s ease;
+}
+
+.upload {
+  --background: linear-gradient(90deg, #3b82f6, #9333ea);
+  --color: white;
+  box-shadow: 0 0 20px rgba(147, 51, 234, 0.6);
+}
+
+.upload:hover {
+  transform: scale(1.05);
+}
+
+.preview {
+  --background: rgba(255, 255, 255, 0.2);
+  --color: white;
+}
+
+.preview:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.view {
+  --background: linear-gradient(90deg, #9333ea, #3b82f6);
+  --color: white;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+}
+
+ion-card[ng-reflect-ng-for-of] {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  margin-top: 12px;
+  transition: 0.3s;
+}
+
+ion-card[ng-reflect-ng-for-of]:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+img, iframe {
+  margin-top: 12px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+}
+
+div[ng-reflect-ng-if] {
+  animation: fadeIn 0.4s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+

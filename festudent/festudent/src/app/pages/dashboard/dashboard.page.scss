@@ -1,0 +1,156 @@
+.dashboard-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(to right, #2172b0, #ae39e0);
+}
+
+.dashboard-container {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.setting{
+    border-radius: 20px;
+    
+    text-align: center;
+    padding-right: 5px;
+}
+
+
+.profile-card {
+  width: 100%;
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  color: #ffffff;
+  transition: 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+.profile-card:hover {
+  transform: translateY(-6px);
+}
+
+.profile-avatar {
+  width: 110px;
+  height: 110px;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+.letter-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 42px;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  border-radius: 50%;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.profile-name {
+  margin: 6px 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.profile-username {
+  font-size: 14px;
+  color: #e0e0e0;
+}
+
+.tap-text {
+  font-size: 12px;
+  margin-top: 8px;
+  opacity: 0.75;
+}
+
+
+.next-card {
+  border-radius: 20px;
+  background: linear-gradient(135deg, #6228e9, #8f5cff);
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.next-card ion-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.next-card p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.upload-button {
+  font-size: 16px;
+  font-weight: 600;
+  --background: #ffffff;
+  --color: #6228e9;
+  --border-radius: 12px;
+}
+
+
+.right-modal {
+  --width: 360px;
+  --height: 100%;
+  --border-radius: 0;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.modal-content {
+  padding: 20px;
+  background-color: #e33bc5;
+  color: #ffffff;
+}
+
+.detail-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.detail-row ion-icon {
+  font-size: 20px;
+  color: #6a11cb;
+}
+
+ion-button {
+  --border-radius: 12px;
+  margin-top: 14px;
+  font-weight: 600;
+}
+
+.center-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

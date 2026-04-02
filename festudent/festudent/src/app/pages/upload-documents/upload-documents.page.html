@@ -1,0 +1,84 @@
+<ion-header>
+  <ion-toolbar color="primary">
+     <ion-buttons slot="start">
+      <ion-back-button (click)="router.navigate(['/dashboard'])"> 
+      </ion-back-button>
+     </ion-buttons>
+    <ion-title>upload documents</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="upload-card">
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Upload documents here</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-input label="Title" placeholder="enter a title"></ion-input>
+        <br>
+      <input type="file" #fileInput (change)="selectfile($event)">
+      <br>
+    </ion-card-content>
+
+    <ion-button
+ 
+  expand="block"
+  class="view"
+  (click)="showFileList = !showFileList">
+  View Uploaded Files
+</ion-button>
+
+  <div *ngIf="showFileList">
+
+  <ion-card *ngFor="let file of uploadedFiles" (click)="openFile(file)" style="cursor:pointer;">
+    <ion-card-content>
+      <strong>{{ file.title }}</strong>
+      <p>{{ file.file }}</p>
+    </ion-card-content>
+  </ion-card>
+
+</div>
+
+
+<div *ngIf="viewUrl" style="margin-top: 15px; text-align:center;">
+
+  <p><strong>Document Preview:</strong></p>
+
+  <img *ngIf="viewIsImage" [src]="viewUrl" width="200" />
+
+  <iframe *ngIf="viewIsPdf" [src]="viewUrl" width="100%" height="400px"></iframe>
+
+  <p *ngIf="!viewIsImage && !viewIsPdf">
+    File preview not supported
+  </p>
+
+</div>
+    
+   <ion-button  class="upload" expand="block" (click)="uploaddoc(fileInput)">
+  Upload Now
+</ion-button>
+
+<ion-button class="preview" expand="block" color="medium" (click)="preview()">
+  Preview
+</ion-button>
+
+
+
+<div *ngIf="previewUrl" style="margin-top: 15px; text-align:center;">
+
+  <p><strong>Preview:</strong></p>
+
+  <img *ngIf="isImage" [src]="previewUrl" width="200" />
+
+  <iframe *ngIf="isPdf" [src]="previewUrl" width="100%" height="300px"></iframe>
+
+  <p *ngIf="!isImage && !isPdf">
+    {{ selectedfile?.name }}
+  </p>
+
+</div>
+
+  </ion-card>
+  </div>
+</ion-content>
