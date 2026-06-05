@@ -43,5 +43,19 @@ getdocuments() {
     this.headers()
   );
 }
+updateprofile(id: number, data: any) {
+  return this.http.put(
+    this.Base + environment.profileurl + id + '/',
+    data,
+    this.headers()
+  );
+}
+changePassword(data: any) {
+  return this.http.post(
+    this.Base + '/auth/users/set_password/',
+    data,
+    this.headers()
+  );
+}
 
 }

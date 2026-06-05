@@ -115,7 +115,7 @@
 .modal-content {
   padding: 20px;
   background-color: #e33bc5;
-  color: #ffffff;
+  color: #000000;
 }
 
 .detail-row {
@@ -153,4 +153,40 @@ ion-button {
     opacity: 1;
     transform: translateX(0);
   }
+}
+
+.edit-input-item {
+  --background: rgba(255, 255, 255, 0.08);
+  --color: #000000;
+  --border-radius: 10px;
+  margin-bottom: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.edit-input-item ion-input {
+  --color: #000000;
+}
+
+.setting-toggle-item {
+  --background: rgba(255, 255, 255, 0.08);
+  --color: #000000;
+  --border-radius: 10px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.setting-toggle-item ion-icon {
+  font-size: 20px;
+  color: #6a11cb;
+}
+
+.setting-section-title {
+  margin-top: 24px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  opacity: 0.9;
 }

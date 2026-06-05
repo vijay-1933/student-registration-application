@@ -30,7 +30,7 @@
           <ion-input name="username" placeholder="username"[(ngModel)]="form.username"></ion-input>
         </ion-item>
         <ion-item>
-          <ion-input name="password" placeholder="password"[(ngModel)]="form.password"></ion-input>
+          <ion-input name="password" placeholder="password" type="password" [(ngModel)]="form.password"></ion-input>
         </ion-item>
         <ion-item>
           <ion-input name="contact" placeholder="contact"[(ngModel)]="form.contact"></ion-input>
@@ -41,12 +41,16 @@
         <ion-item>
           <ion-input name="address" placeholder="address"[(ngModel)]="form.address"></ion-input>
         </ion-item>
+        <div *ngIf="errMsg" style="color: #ff3333; text-align: center; margin-top: 10px; margin-bottom: 10px; font-size: 14px; white-space: pre-line; font-weight: bold;">
+          {{ errMsg }}
+        </div>
         <ion-button  expand="block" class="signup-btn" (click)="signup()">CREATE ACCOUNT</ion-button>
         <p style="text-align:center;margin-top:10px;">
           Already have an account?
           <span style="color:blue;cursor:pointer;"(click)="goToLogin()">
             Log in
           </span>
+        </p>
       </ion-card>
   </div>
 </ion-content>
